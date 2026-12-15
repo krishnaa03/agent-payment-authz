@@ -1,0 +1,12 @@
+[project]
+name = "agent-payment-authz"
+version = "0.1.0"
+description = "Zero-trust authorization layer that lets AI agents make payments safely"
+requires-python = ">=3.12"
+dependencies = ["anthropic", "mcp>=2", "claude-agent-sdk", "pydantic"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

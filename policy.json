@@ -1,0 +1,7 @@
+{
+  "allowed_merchants": ["zomato", "amazon-in", "bigbasket", "uber", "bookmyshow", "flipkart"],
+  "per_txn_cap": 5000,
+  "daily_cap": 15000,
+  "step_up_above": 2000,
+  "price_tolerance": 0.05
+}
